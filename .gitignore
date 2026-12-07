@@ -1,1 +1,7 @@
-PLACEHOLDER_GITIGNORE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+*.log
+.pytest_cache/
